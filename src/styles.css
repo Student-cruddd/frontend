@@ -1,7 +1,7 @@
 :root {
   font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
   color: #12263a;
-  background: linear-gradient(140deg, #f8fafc 0%, #f1f5f9 35%, #e2e8f0 100%);
+           background: linear-gradient(140deg, #f8fafc 0%, #f1f5f9 35%, #e2e8f0 100%);
 }
 
 * {
